@@ -1,0 +1,23 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+crash.log
+
+# Sensitive or system files
+*.pem
+*.key
+*.pub
+*.bak
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Ignore any SSH key files
+~/.ssh/
